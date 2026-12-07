@@ -1,0 +1,7 @@
+﻿If you use Claude Code for web design, then here are three skills you gotta try out.
+
+Now, the first one's pretty obvious. That's the Frontend Design skill from Anthropic, and it's the easiest way to go from AI slop frontends to something that actually looks pretty decent.
+
+Number two is the UI UX Pro Max skill. This is like the frontend skill, but on steroids. This one includes an entire reasoning engine that has specialized rules depending on whatever niche you're trying to build for.
+
+Now, the third tool is Playwright CLI. Now, this isn't a web design tool, but it is perfect for actually testing the websites you build. Let's say you adjust a form submission. Well, if I use the Playwright CLI tool, I can then have Claude Code spin up three instances of Chrome and use a browser automation that tests the form from a bunch of different angles to make sure it's actually working. So this is a huge time saver.

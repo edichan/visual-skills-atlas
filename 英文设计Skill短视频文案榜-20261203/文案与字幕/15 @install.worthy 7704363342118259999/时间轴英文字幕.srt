@@ -1,0 +1,63 @@
+﻿1
+00:00:00,060 --> 00:00:02,260
+You've seen cartoon history shorts like this,
+
+2
+00:00:02,261 --> 00:00:05,781
+but no animator drew this one and no AI video generator made it.
+
+3
+00:00:05,782 --> 00:00:08,021
+It's code from a free Claude skill.
+
+4
+00:00:08,022 --> 00:00:12,621
+This one's about 1831. 74 soldiers march across an iron bridge,
+
+5
+00:00:12,622 --> 00:00:14,021
+every boot hitting at once.
+
+6
+00:00:14,022 --> 00:00:16,361
+Under the hood, it's a plain 3D town.
+
+7
+00:00:16,362 --> 00:00:18,261
+So the recipe inks every outline,
+
+8
+00:00:18,262 --> 00:00:20,221
+blurs the background like a real lens,
+
+9
+00:00:20,222 --> 00:00:22,241
+and even synthesizes the march music.
+
+10
+00:00:22,300 --> 00:00:23,860
+Then the bridge starts bouncing.
+
+11
+00:00:23,861 --> 00:00:25,701
+The soldiers stomp harder for fun,
+
+12
+00:00:25,702 --> 00:00:28,421
+and one bolt snaps. The whole end drops into the river.
+
+13
+00:00:28,422 --> 00:00:31,281
+My Mac rendered all 67 seconds and 44.
+
+14
+00:00:31,340 --> 00:00:33,700
+So copy the folder into your Claude skills,
+
+15
+00:00:33,701 --> 00:00:36,481
+tell Claude your story, and it follows the same recipe.
+
+16
+00:00:36,540 --> 00:00:38,320
+Save this for your first cartoon.

@@ -1,0 +1,7 @@
+﻿You've seen cartoon history shorts like this, but no animator drew this one, and no AI video generator made it. It's code from a free Claude skill.
+
+This one's about 1831. Seventy-four soldiers march across an iron bridge, every boot hitting at once. Under the hood, it's a plain 3D town. So the recipe inks every outline, blurs the background like a real lens, and even synthesizes the march music.
+
+Then the bridge starts bouncing. The soldiers stomp harder for fun, and one bolt snaps. The whole end drops into the river.
+
+My Mac rendered all 67 seconds in 44. So copy the folder into your Claude skills, tell Claude your story, and it follows the same recipe. Save this for your first cartoon.

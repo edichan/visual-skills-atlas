@@ -1,0 +1,11 @@
+﻿There's a brand-new GitHub repo with the design systems of Apple, Stripe, and 56 leading companies. And you can use any of them to build your next website. Here's exactly how.
+
+First, open Claude Code and ask it to install awesome-design-md. It takes a few seconds, and now you have 58 design systems on your machine.
+
+On the left side, you can see all the available designs. Stripe, Linear, Raycast, Notion, and even SpaceX. Open the preview file to see how each one looks. By the way, you can see that everything is laid out—colors, typography, components—and pick the one that matches the style you want.
+
+Now just tell Claude Code to build the website using this design system. Here's the results. As you can see, the design system is respected, but the layout is still pretty generic.
+
+To fix that, install this skill and ask Claude Code to refine the site. Now we have something way better, and that's five minutes of work. Now imagine what you can build after a full hour.
+
+Comment “DESIGN” and I'll send you my full setup guide.

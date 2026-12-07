@@ -1,0 +1,7 @@
+﻿Build stunning websites using Claude Code. Here's how to set it up.
+
+First, search for the UI UX Pro Max skill on GitHub. Copy the URL and then paste it into Claude Code and say, “Install this skill.” This gives Claude a database of over 50 UI styles, 97 color palettes, and 57 font pairings.
+
+Next, go to 21st.dev and grab their Magic MCP server command. Paste it into Claude Code and say, “Install this MCP server.” Now, when you ask Claude to build a website, the output includes proper animations, glassmorphism, gradients, and layouts that actually look professional.
+
+So if you'd like to check this out for yourself, just comment “design” and the links will be sent your way.

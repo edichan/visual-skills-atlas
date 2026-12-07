@@ -1,0 +1,9 @@
+﻿If you want Claude to make videos like a real motion designer, you need these three repos that are 100% free.
+
+The first one is Vox Explainer. It turns any content into a Vox-style video with voiceover and graphics. If you've seen Vox videos before, you know just how engaging they are. And now this skill makes Claude do it for you. For this, you'll need an API key for the voice and visuals.
+
+The second one is a Claude Drawing Skill. It paints and animates everything in code, so you don't spend a single image credit.
+
+The third one is Bang Motion. It builds your opener with text and a camera that moves like a real video, so every video gets its own look instead of looking exactly the same.
+
+If you want to stay at the cutting edge of AI, hit subscribe for more content like this.

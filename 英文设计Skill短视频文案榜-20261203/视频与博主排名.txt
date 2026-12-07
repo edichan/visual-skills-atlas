@@ -1,0 +1,63 @@
+﻿英文设计 Skill 短视频与博主榜 / 2026-12-03
+共核对 100 条 TikTok 作品的原站数据。下列 15 条英文短视频均以视觉设计为主题，讲解或实际使用了具体的 AI 设计 Skill，按单条播放量排序。
+统计日期为北京时间 2026 年 12 月 3 日，播放、收藏、点赞和粉丝数取自 TikTok 公开作品数据。通过中英文技能名、网页与品牌设计、Figma、海报插画、动态设计、演示稿及作者主页发现候选，按作品 ID 去重，限 3 分钟以内、有英语口播的短视频。纯提示词、只谈通用软件、图文轮播及仅偶尔提及设计的综合合集未计入。博主榜覆盖本榜入选作者，默认按其最高单条入选视频的播放量排序。结果代表本次核查的样本，数字会随时间变化。15 条均提供 TikTok 原生英文自动字幕。VTT 保留原文件，SRT 沿用原字幕内容和时间轴，英文阅读稿轻校了标点、分段与可核实的专名。品牌合作依据作者公开标注。
+
+视频榜（播放量从高到低）
+01　@adrien.ninet　3 个 Figma Skill：动效、组件状态、客户评论　|　951,900 播放　341 赞　229 收藏　24 分享　2 评论　|　48 秒　|　2026-11-04
+https://www.tiktok.com/@adrien.ninet/video/7703983805425634593　作者标注 #figmapartner
+
+02　@adrien.ninet　3 个 Claude Code Skill，让静态界面动起来　|　830,500 播放　52,300 赞　58,852 收藏　6,366 分享　4,773 评论　|　47 秒　|　2026-04-07
+https://www.tiktok.com/@adrien.ninet/video/7625752476410563862
+
+03　@willfrancis24　把自己的品牌演示稿做成 Claude Skill　|　767,400 播放　31,900 赞　39,293 收藏　5,525 分享　189 评论　|　96 秒　|　2026-04-16
+https://www.tiktok.com/@willfrancis24/video/7629019066505678083
+
+04　@ai.with.andrew　用 UI UX Pro Max 和 21st.dev 做网站　|　714,500 播放　34,300 赞　38,994 收藏　5,270 分享　3,636 评论　|　38 秒　|　2026-06-06
+https://www.tiktok.com/@ai.with.andrew/video/7647989988969254152
+
+05　@alex.carterr__　用 Apple 设计原则审查一个现有网站　|　371,100 播放　16,900 赞　17,266 收藏　2,998 分享　200 评论　|　42 秒　|　2026-10-09
+https://www.tiktok.com/@alex.carterr__/video/7694423230660103457
+
+06　@jensheitmann_　把样机、设计 Skill 和组件库接成一套工作流　|　367,900 播放　23,200 赞　31,019 收藏　5,737 分享　241 评论　|　57 秒　|　2026-03-04
+https://www.tiktok.com/@jensheitmann_/video/7613073206722727198
+
+07　@skill.stack.store　一条动效导演 Skill 拆解自己的宣传片　|　325,900 播放　22,100 赞　17,672 收藏　3,029 分享　2,008 评论　|　119 秒　|　2026-10-26
+https://www.tiktok.com/@skill.stack.store/video/7700683744876711199
+
+08　@adrien.ninet　先借用 58 套设计系统，再用 Skill 精修　|　217,500 播放　13,800 赞　15,706 收藏　1,874 分享　868 评论　|　54 秒　|　2026-04-09
+https://www.tiktok.com/@adrien.ninet/video/7626499323106299158
+
+09　@chase_ai_　网页设计常用的 3 项 Claude Code 工具　|　171,700 播放　7,495 赞　8,843 收藏　1,075 分享　45 评论　|　46 秒　|　2026-03-17
+https://www.tiktok.com/@chase_ai_/video/7618057239282076942
+
+10　@nocode.joshua　48 秒按能力递进分享 6 个设计 Skill　|　153,500 播放　6,908 赞　10,809 收藏　2,025 分享　32 评论　|　48 秒　|　2026-06-22
+https://www.tiktok.com/@nocode.joshua/video/7654197612857298184
+
+11　@adrien.ninet　把仪表盘从静态页面做成动态界面　|　149,600 播放　6,589 赞　8,652 收藏　880 分享　25 评论　|　42 秒　|　2026-05-31
+https://www.tiktok.com/@adrien.ninet/video/7645777424940125473
+
+12　@jackroberts____　Vox 拼贴、代码绘画和动态片头：3 款动效资源　|　140,900 播放　9,560 赞　13,875 收藏　2,462 分享　36 评论　|　40 秒　|　2026-11-28
+https://www.tiktok.com/@jackroberts____/video/7712959661644811559
+
+13　@nicksaraevdaily　用 MotionSites 参考库做有动效的网站　|　126,100 播放　8,639 赞　12,008 收藏　2,386 分享　141 评论　|　25 秒　|　2026-11-02
+https://www.tiktok.com/@nicksaraevdaily/video/7703291556622601495
+
+14　@duncanrogoff　5 个让前端设计摆脱模板感的资源　|　114,200 播放　5,829 赞　8,093 收藏　1,665 分享　28 评论　|　57 秒　|　2026-09-17
+https://www.tiktok.com/@duncanrogoff/video/7686228759833300237
+
+15　@install.worthy　用 Claude Animated Shorts 讲一座桥倒塌的故事　|　99,500 播放　5,606 赞　5,027 收藏　786 分享　60 评论　|　38 秒　|　2026-11-05
+https://www.tiktok.com/@install.worthy/video/7704363342118259999
+
+博主榜（按最高单条入选视频的播放量）
+01　@adrien.ninet　|　最高 951,900 播放　|　313,200 粉丝　|　4 条入选　|　https://www.tiktok.com/@adrien.ninet
+02　@willfrancis24　|　最高 767,400 播放　|　302,800 粉丝　|　1 条入选　|　https://www.tiktok.com/@willfrancis24
+03　@ai.with.andrew　|　最高 714,500 播放　|　75,800 粉丝　|　1 条入选　|　https://www.tiktok.com/@ai.with.andrew
+04　@alex.carterr__　|　最高 371,100 播放　|　17,500 粉丝　|　1 条入选　|　https://www.tiktok.com/@alex.carterr__
+05　@jensheitmann_　|　最高 367,900 播放　|　16,200 粉丝　|　1 条入选　|　https://www.tiktok.com/@jensheitmann_
+06　@skill.stack.store　|　最高 325,900 播放　|　6,621 粉丝　|　1 条入选　|　https://www.tiktok.com/@skill.stack.store
+07　@chase_ai_　|　最高 171,700 播放　|　162,900 粉丝　|　1 条入选　|　https://www.tiktok.com/@chase_ai_
+08　@nocode.joshua　|　最高 153,500 播放　|　159,900 粉丝　|　1 条入选　|　https://www.tiktok.com/@nocode.joshua
+09　@jackroberts____　|　最高 140,900 播放　|　98,000 粉丝　|　1 条入选　|　https://www.tiktok.com/@jackroberts____
+10　@nicksaraevdaily　|　最高 126,100 播放　|　2,187 粉丝　|　1 条入选　|　https://www.tiktok.com/@nicksaraevdaily
+11　@duncanrogoff　|　最高 114,200 播放　|　100,700 粉丝　|　1 条入选　|　https://www.tiktok.com/@duncanrogoff
+12　@install.worthy　|　最高 99,500 播放　|　1,338 粉丝　|　1 条入选　|　https://www.tiktok.com/@install.worthy

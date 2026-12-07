@@ -1,0 +1,87 @@
+﻿1
+00:00:00,000 --> 00:00:03,520
+there's a brand new Github repo with a decent systems of Apple
+
+2
+00:00:03,521 --> 00:00:05,841
+Stripe and 56 leading companies
+
+3
+00:00:05,842 --> 00:00:08,521
+and you can use any of them to build your next website
+
+4
+00:00:08,522 --> 00:00:10,041
+here's exactly how first
+
+5
+00:00:10,042 --> 00:00:13,041
+open cloud code and ask you to install awesome design mg
+
+6
+00:00:13,042 --> 00:00:14,161
+it takes a few seconds
+
+7
+00:00:14,162 --> 00:00:17,001
+and now you have 58 decent systems on your machine
+
+8
+00:00:17,002 --> 00:00:19,741
+on the left side you can see all the available designs
+
+9
+00:00:19,800 --> 00:00:21,560
+try Linear Raycast
+
+10
+00:00:21,561 --> 00:00:26,001
+Notion and even Spacex open the preview file to see how each one looks
+
+11
+00:00:26,002 --> 00:00:26,521
+by the way
+
+12
+00:00:26,522 --> 00:00:30,541
+you can see that everything is laid out to loss typography components
+
+13
+00:00:30,640 --> 00:00:32,920
+and pick the one that matches the style you want
+
+14
+00:00:32,921 --> 00:00:36,761
+now just tell Cloudco to build the website using this design system
+
+15
+00:00:36,762 --> 00:00:38,081
+here's the results as you can see
+
+16
+00:00:38,082 --> 00:00:40,121
+the design system is respected
+
+17
+00:00:40,122 --> 00:00:42,241
+but the layout is still pretty generic
+
+18
+00:00:42,242 --> 00:00:46,161
+to fix that install this skill and ask Lotco to refine the site
+
+19
+00:00:46,162 --> 00:00:47,801
+now we have something way better
+
+20
+00:00:47,802 --> 00:00:49,241
+and that's 5 minutes of work
+
+21
+00:00:49,242 --> 00:00:52,001
+now imagine what you can build after a full hour
+
+22
+00:00:52,002 --> 00:00:54,661
+comment design and I'll send you my full setup guide

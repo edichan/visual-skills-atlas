@@ -1,0 +1,7 @@
+﻿Someone has turned Apple's entire design philosophy into a Claude skill. So now you can give Claude the same rules that Apple uses to make its product look so premium.
+
+Once you install the skill, don't just use it to build another website from scratch. Give Claude a website you have already and tell it to audit the design using Apple's principles. It can go through your typography, spacing, hierarchy, animations, and layout. Find all the small design decisions making your website feel cheap, then have it actually fix them for you.
+
+So you're not asking Claude to copy Apple's website. You're giving it the design principles behind why Apple's products look so good, and then you're applying that to your own stuff.
+
+The full skill is available in the comments. Subscribe for useful updates on robots, chips, and infrastructure!

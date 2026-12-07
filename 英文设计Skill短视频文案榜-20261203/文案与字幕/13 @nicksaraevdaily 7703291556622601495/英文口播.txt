@@ -1,0 +1,5 @@
+﻿Somebody just packed over 700 of their best website designs into a free skill so your AI can learn from that and stop building shitty sites. It's called MotionSites, and it's fully open source.
+
+You just install it in Claude Code, Codex, Cursor, or really any agent, and ask for a website, and they'll build a cinematic, animated one instead of generic AI slop. From fashion brands to gaming screens and even luxury real estate pages, this will do it all for you.
+
+Wanna try it for yourselves? Just check the pinned comment below.

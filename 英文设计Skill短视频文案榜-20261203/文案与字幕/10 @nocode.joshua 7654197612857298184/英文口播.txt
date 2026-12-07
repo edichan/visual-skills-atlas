@@ -1,0 +1,13 @@
+﻿Ten out of ten Claude skills that every designer needs, but they get increasingly more powerful.
+
+Number one is the Emil Kowalski design skill. You see, most AI design is static, but this adds motion to components.
+
+Number two is the UI UX Pro Max. It gives Claude a full design brain, like layouts, colours, fonts and charts.
+
+Number three is the Web Design Guidelines skill. It audits your code against Vercel's latest design rules and flags weak designs.
+
+Number four is Brandkit. It turns a rough idea into a full brand board with logos, colours, mockups and visual direction.
+
+Number five is the Extract Design System skill. It pulls colours, fonts, typography, spacing and shadows from any public website.
+
+Number six is Image to Code. It turns a visual reference into a real coded website without losing any of the design details.

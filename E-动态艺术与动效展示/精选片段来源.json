@@ -1,0 +1,38 @@
+[
+  {
+    "skill": "Kinetic Title Drop",
+    "author": "Lookbk / Aximora Labs",
+    "original": "https://lookbk.dev/skills/kinetic-title-drop",
+    "source_start": 0
+  },
+  {
+    "skill": "Vox-style Video",
+    "author": "SousekiL",
+    "original": "https://github.com/SousekiL/vox-style-video/blob/302bc8dae33069b8fad80c6bbee23978db8f8e01/docs/media/explainer-demo-720p.mp4",
+    "source_start": 2.7
+  },
+  {
+    "skill": "Motion for Anything You Draw",
+    "author": "Ross (@rossark0)",
+    "original": "https://github.com/rossark0/rossark-motion-skill#demos",
+    "source_start": 3
+  },
+  {
+    "skill": "Every Frame Is Code",
+    "author": "kiselas / Aleksandr",
+    "original": "https://kiselas.github.io/every-frame-is-code/pixel/",
+    "source_start": 40
+  },
+  {
+    "skill": "Shader Liquid Glass",
+    "author": "ChloeHPR · Playful Design",
+    "original": "https://github.com/Playful-Design/liquid-glass-skill#before-and-after-examples",
+    "source_start": 0.7
+  },
+  {
+    "skill": "Animate Ink Landscapes",
+    "author": "Meng To",
+    "original": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/animate-ink-landscapes/demo",
+    "source_start": 0
+  }
+]

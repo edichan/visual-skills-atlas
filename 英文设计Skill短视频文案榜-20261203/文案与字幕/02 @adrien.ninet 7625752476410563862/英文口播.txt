@@ -1,0 +1,9 @@
+﻿Three Claude Code skills every designer should install right now. The last one is my favorite.
+
+First, Emil Kowalski’s design skill. Usually, when you vibe code, everything comes out static with no animations. This skill teaches Claude how to add the right easing and motion to your interfaces. Install it with one command and your UI instantly feels alive.
+
+Next, uninstall whatever frontend skill you’re using and replace it with Impeccable Design. It gives Claude 20 design commands for typography, color contrast, layout, and spacing. Just run /polish and Claude cleans up your entire interface.
+
+Finally, my personal favorite, Taste Skill. This one pulls real design references and examples so Claude stops generating generic-looking sites. And the results are pretty impressive, as you can see.
+
+Comment “SKILL” and I’ll send you a complete install guide, plus a free course on Claude Code for beginners.

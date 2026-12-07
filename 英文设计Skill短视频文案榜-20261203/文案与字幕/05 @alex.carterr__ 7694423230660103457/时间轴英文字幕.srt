@@ -1,0 +1,79 @@
+﻿1
+00:00:00,060 --> 00:00:03,180
+Someone has turned Apple's entire design philosophy
+
+2
+00:00:03,181 --> 00:00:04,741
+into a Claude skill. So
+
+3
+00:00:04,742 --> 00:00:06,741
+now you can give Claude the same rules
+
+4
+00:00:06,742 --> 00:00:09,821
+that apple uses to make its product look so premium.
+
+5
+00:00:09,822 --> 00:00:10,981
+Once you install the skill,
+
+6
+00:00:10,982 --> 00:00:13,621
+don't just use it to build another website from scratch.
+
+7
+00:00:13,622 --> 00:00:15,581
+Give Claude a website you have already
+
+8
+00:00:15,582 --> 00:00:18,601
+and tell it to audit the design using Apple's principles.
+
+9
+00:00:18,602 --> 00:00:20,301
+It can go through your typography,
+
+10
+00:00:20,302 --> 00:00:21,821
+spacing, hierarchy,
+
+11
+00:00:21,822 --> 00:00:23,261
+animations, and layout.
+
+12
+00:00:23,262 --> 00:00:26,841
+Find all the small design decisions making your website feel cheap,
+
+13
+00:00:26,842 --> 00:00:28,741
+then have it actually fix them for you.
+
+14
+00:00:28,742 --> 00:00:31,461
+So you're not asking Claude to copy Apple's website,
+
+15
+00:00:31,462 --> 00:00:33,181
+you're giving it the design principles
+
+16
+00:00:33,182 --> 00:00:35,581
+behind why Apple's products look so good,
+
+17
+00:00:35,582 --> 00:00:37,541
+and then you're applying that to your own stuff.
+
+18
+00:00:37,542 --> 00:00:39,461
+The full skill is available in the comments.
+
+19
+00:00:39,462 --> 00:00:41,621
+Subscribe for useful updates on robots,
+
+20
+00:00:41,622 --> 00:00:42,912
+chips, and infrastructure!

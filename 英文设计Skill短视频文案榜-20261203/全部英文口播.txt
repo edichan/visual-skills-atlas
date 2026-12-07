@@ -1,0 +1,202 @@
+﻿英文设计 Skill 短视频口播合集 / 2026-12-03
+English spoken script · lightly edited from TikTok English auto-captions
+
+
+01　@adrien.ninet　|　3 个 Figma Skill：动效、组件状态、客户评论
+951,900 views　·　48 s　·　https://www.tiktok.com/@adrien.ninet/video/7703983805425634593
+
+Three Figma skills every designer should install right now. The last one is my favorite.
+
+First, /find-animation-opportunities. Usually, when you design in Figma, your screens look great, but everything stays static. This skill scans your designs and suggests motion with the exact easing and timing. I keep what fits my style and the UI instantly feels alive.
+
+Next, /ui-state-expander. Attach your design library, run the skill, and it builds the loading, empty, error, and success states of your screen with your own components. Now your developer gets every screen, not just the pretty ones.
+
+Finally, my personal favorite, /comments-do-try-consider. You know that file with 40 client comments that all contradict each other? This skill reads every single one and turns them into a clear “do, try, and consider” plan right on the canvas.
+
+Figma Agent is now available on all Figma plans, so try it yourself!
+
+02　@adrien.ninet　|　3 个 Claude Code Skill，让静态界面动起来
+830,500 views　·　47 s　·　https://www.tiktok.com/@adrien.ninet/video/7625752476410563862
+
+Three Claude Code skills every designer should install right now. The last one is my favorite.
+
+First, Emil Kowalski’s design skill. Usually, when you vibe code, everything comes out static with no animations. This skill teaches Claude how to add the right easing and motion to your interfaces. Install it with one command and your UI instantly feels alive.
+
+Next, uninstall whatever frontend skill you’re using and replace it with Impeccable Design. It gives Claude 20 design commands for typography, color contrast, layout, and spacing. Just run /polish and Claude cleans up your entire interface.
+
+Finally, my personal favorite, Taste Skill. This one pulls real design references and examples so Claude stops generating generic-looking sites. And the results are pretty impressive, as you can see.
+
+Comment “SKILL” and I’ll send you a complete install guide, plus a free course on Claude Code for beginners.
+
+03　@willfrancis24　|　把自己的品牌演示稿做成 Claude Skill
+767,400 views　·　96 s　·　https://www.tiktok.com/@willfrancis24/video/7629019066505678083
+
+Here’s how to use Claude to create gorgeous, on-brand presentation decks. This is probably the most common thing people ask me in my workshops. Yes, you can use things like Gamma, but honestly, you just need to train Claude and it will do a fantastic job for you. This will work on a free or paid account.
+
+Okay, so your skills. If you go to Customize in the left-hand menu, you’ll see that’s where they live. Okay, now Claude already has a skill for producing PowerPoint decks, but we’re gonna create a new one.
+
+So open your best PowerPoint presentation and screenshot a few of the best slides, or the different layouts that you wanna capture. Maybe title slide, section title, bullet points slide, things like that, right?
+
+Start a new chat in Claude, drop those screenshots in, and say, “I wanna create a skill to produce on-brand PowerPoint presentations. Use these screenshots to define the rules.” What I would also do is drop in your font files, and also, if you know your brand colours, then paste them in as well.
+
+When it’s done creating that skill, it might actually run a test and show you a few slides. Or if it doesn’t, just say, “Test this skill with a five-slide deck. Our social media performance. Just make the numbers up for now.” Okay? And that will give you a sense of how it will respond when it’s doing real work for you.
+
+Now there’s probably gonna be things you don’t like, things that need tweaking. That’s normal. So now you just say, “Thanks, a few amends,” and just list all the things you wanna change. Try and capture them all in one chat to save time, but just keep tweaking it till it’s perfect.
+
+And then when you’re happy, hit Save Skill and that gets saved into those skills that we saw in the Customize section. And that’s it. And now, anytime, you can give it spreadsheets, raw data, vague ideas for it to go and research, and it will be able to create beautifully branded decks for you.
+
+04　@ai.with.andrew　|　用 UI UX Pro Max 和 21st.dev 做网站
+714,500 views　·　38 s　·　https://www.tiktok.com/@ai.with.andrew/video/7647989988969254152
+
+Build stunning websites using Claude Code. Here's how to set it up.
+
+First, search for the UI UX Pro Max skill on GitHub. Copy the URL and then paste it into Claude Code and say, “Install this skill.” This gives Claude a database of over 50 UI styles, 97 color palettes, and 57 font pairings.
+
+Next, go to 21st.dev and grab their Magic MCP server command. Paste it into Claude Code and say, “Install this MCP server.” Now, when you ask Claude to build a website, the output includes proper animations, glassmorphism, gradients, and layouts that actually look professional.
+
+So if you'd like to check this out for yourself, just comment “design” and the links will be sent your way.
+
+05　@alex.carterr__　|　用 Apple 设计原则审查一个现有网站
+371,100 views　·　42 s　·　https://www.tiktok.com/@alex.carterr__/video/7694423230660103457
+
+Someone has turned Apple's entire design philosophy into a Claude skill. So now you can give Claude the same rules that Apple uses to make its product look so premium.
+
+Once you install the skill, don't just use it to build another website from scratch. Give Claude a website you have already and tell it to audit the design using Apple's principles. It can go through your typography, spacing, hierarchy, animations, and layout. Find all the small design decisions making your website feel cheap, then have it actually fix them for you.
+
+So you're not asking Claude to copy Apple's website. You're giving it the design principles behind why Apple's products look so good, and then you're applying that to your own stuff.
+
+The full skill is available in the comments. Subscribe for useful updates on robots, chips, and infrastructure!
+
+06　@jensheitmann_　|　把样机、设计 Skill 和组件库接成一套工作流
+367,900 views　·　57 s　·　https://www.tiktok.com/@jensheitmann_/video/7613073206722727198
+
+You probably haven't unlocked the full design power of your Claude Code. And I'm not just talking about the frontend skill. Here are three systems you need to install into your Claude Code right now to really take your web and app design to the next level.
+
+First, you need to install Google's Stitch MCP and Nano Banana 2 to make really powerful mockups for Claude Code to use as reference.
+
+Next, you need to get this pro UX/UI design skill from this GitHub library here. And to tie it all together, you need to use an asset library like 21st.dev that holds a ton of beautiful 3D and reactive components for you to use in your apps or websites.
+
+Now, using all three together will take your designs looking from something like this into looking something like this, this, or this. When it comes to designing with AI, we as the humans are the ones that set the standard of the quality. Using these three systems will raise the floor of all of your future projects.
+
+07　@skill.stack.store　|　一条动效导演 Skill 拆解自己的宣传片
+325,900 views　·　119 s　·　https://www.tiktok.com/@skill.stack.store/video/7700683744876711199
+
+This video went viral, and everyone’s asking the same thing. What’s the prompt? Wrong question. Because Claude didn’t make this. Not alone. Ask it for a cool motion video and you get slop. The difference? A director.
+
+His name is Miftahul, and he wrote his directing down as a skill file. Same AI, different director. And this video you’re watching right now? Made with that same skill. Which means you can make videos at this exact level too. Over 500 people already have it. And this video? It’s already the tutorial. So let’s cook.
+
+But first, one thing I have to show you, because without it, none of this works for you. There is no magic prompt. There never was. And no, Miftahul isn’t selling you a course. His videos already sit near the top of the market. He’s giving you something better. A skill file.
+
+And honestly, it’s not just a skill. It’s a full plugin, because the prompt is the skill. Fifty kilobytes that teach Claude to think like a real motion designer and editor. Script, storyboard, animation, captions, voiceover, sound design, the final mix. Not a prompt. A whole crew in one file.
+
+Here’s the part nobody tells you. To build this, Miftahul did everything himself. Every system, every rule, every fix. That ad alone? Six versions. Fix this transition. Lower that whoosh. Hold the ending one beat longer. Now all of that lives inside the skill.
+
+The skill is the framework. It does 75% of the video. The other 25%? That’s you. Your idea, your taste, your notes. He did the hard part so you don’t have to.
+
+Comment “SKILL” for the file. Comment “TUTORIAL” for the next part in your DMs. Or tap the pinned comment.
+
+08　@adrien.ninet　|　先借用 58 套设计系统，再用 Skill 精修
+217,500 views　·　54 s　·　https://www.tiktok.com/@adrien.ninet/video/7626499323106299158
+
+There's a brand-new GitHub repo with the design systems of Apple, Stripe, and 56 leading companies. And you can use any of them to build your next website. Here's exactly how.
+
+First, open Claude Code and ask it to install awesome-design-md. It takes a few seconds, and now you have 58 design systems on your machine.
+
+On the left side, you can see all the available designs. Stripe, Linear, Raycast, Notion, and even SpaceX. Open the preview file to see how each one looks. By the way, you can see that everything is laid out—colors, typography, components—and pick the one that matches the style you want.
+
+Now just tell Claude Code to build the website using this design system. Here's the results. As you can see, the design system is respected, but the layout is still pretty generic.
+
+To fix that, install this skill and ask Claude Code to refine the site. Now we have something way better, and that's five minutes of work. Now imagine what you can build after a full hour.
+
+Comment “DESIGN” and I'll send you my full setup guide.
+
+09　@chase_ai_　|　网页设计常用的 3 项 Claude Code 工具
+171,700 views　·　46 s　·　https://www.tiktok.com/@chase_ai_/video/7618057239282076942
+
+If you use Claude Code for web design, then here are three skills you gotta try out.
+
+Now, the first one's pretty obvious. That's the Frontend Design skill from Anthropic, and it's the easiest way to go from AI slop frontends to something that actually looks pretty decent.
+
+Number two is the UI UX Pro Max skill. This is like the frontend skill, but on steroids. This one includes an entire reasoning engine that has specialized rules depending on whatever niche you're trying to build for.
+
+Now, the third tool is Playwright CLI. Now, this isn't a web design tool, but it is perfect for actually testing the websites you build. Let's say you adjust a form submission. Well, if I use the Playwright CLI tool, I can then have Claude Code spin up three instances of Chrome and use a browser automation that tests the form from a bunch of different angles to make sure it's actually working. So this is a huge time saver.
+
+10　@nocode.joshua　|　48 秒按能力递进分享 6 个设计 Skill
+153,500 views　·　48 s　·　https://www.tiktok.com/@nocode.joshua/video/7654197612857298184
+
+Ten out of ten Claude skills that every designer needs, but they get increasingly more powerful.
+
+Number one is the Emil Kowalski design skill. You see, most AI design is static, but this adds motion to components.
+
+Number two is the UI UX Pro Max. It gives Claude a full design brain, like layouts, colours, fonts and charts.
+
+Number three is the Web Design Guidelines skill. It audits your code against Vercel's latest design rules and flags weak designs.
+
+Number four is Brandkit. It turns a rough idea into a full brand board with logos, colours, mockups and visual direction.
+
+Number five is the Extract Design System skill. It pulls colours, fonts, typography, spacing and shadows from any public website.
+
+Number six is Image to Code. It turns a visual reference into a real coded website without losing any of the design details.
+
+11　@adrien.ninet　|　把仪表盘从静态页面做成动态界面
+149,600 views　·　42 s　·　https://www.tiktok.com/@adrien.ninet/video/7645777424940125473
+
+You can now build dashboards that don't look like AI-generated in literally under ten minutes. Here's the three-step process.
+
+Step one. Go to this site and pick the dashboard block you like. Copy the prompt and paste it into Claude Code. Then describe what the dashboard is for so Claude adapts the template instead of just replicating it.
+
+Step two. Open Limora and go to Background Image. Describe the visual you want and adjust the settings. Then download the image, upload it to Claude Code, and ask it to add it in your dashboard as a banner. This is what makes your dashboard stop looking like every other AI build.
+
+Step three. Install this skill in Claude Code and ask it to animate your interface. Refine your design, and once everything looks good, ask Claude to publish it, and your dashboard is live.
+
+My full workflow guide is linked in my bio. Go grab it.
+
+12　@jackroberts____　|　Vox 拼贴、代码绘画和动态片头：3 款动效资源
+140,900 views　·　40 s　·　https://www.tiktok.com/@jackroberts____/video/7712959661644811559
+
+If you want Claude to make videos like a real motion designer, you need these three repos that are 100% free.
+
+The first one is Vox Explainer. It turns any content into a Vox-style video with voiceover and graphics. If you've seen Vox videos before, you know just how engaging they are. And now this skill makes Claude do it for you. For this, you'll need an API key for the voice and visuals.
+
+The second one is a Claude Drawing Skill. It paints and animates everything in code, so you don't spend a single image credit.
+
+The third one is Bang Motion. It builds your opener with text and a camera that moves like a real video, so every video gets its own look instead of looking exactly the same.
+
+If you want to stay at the cutting edge of AI, hit subscribe for more content like this.
+
+13　@nicksaraevdaily　|　用 MotionSites 参考库做有动效的网站
+126,100 views　·　25 s　·　https://www.tiktok.com/@nicksaraevdaily/video/7703291556622601495
+
+Somebody just packed over 700 of their best website designs into a free skill so your AI can learn from that and stop building shitty sites. It's called MotionSites, and it's fully open source.
+
+You just install it in Claude Code, Codex, Cursor, or really any agent, and ask for a website, and they'll build a cinematic, animated one instead of generic AI slop. From fashion brands to gaming screens and even luxury real estate pages, this will do it all for you.
+
+Wanna try it for yourselves? Just check the pinned comment below.
+
+14　@duncanrogoff　|　5 个让前端设计摆脱模板感的资源
+114,200 views　·　57 s　·　https://www.tiktok.com/@duncanrogoff/video/7686228759833300237
+
+Stop building ugly front ends with Claude. There are five free repos that literally give it design skills, and here they are.
+
+First, Taste Skill. Built for one thing. Killing that AI-generated look.
+
+Next, UI UX Pro Max. 128,000 stars. It gives Claude actual taste. Layout, typography, color, everything.
+
+Then, Awesome Claude Design. Sixty-eight prebuilt design systems you can drop in so nothing starts from a blank page.
+
+Number four, Design Motion Principles. Layers in animation, transitions, and easing curves so your builds actually move.
+
+The last one is wild. DESIGN.md Chrome. Load up any site, click the extension, and boom, you get the entire design system exported.
+
+And if you actually want to go deep on this stuff, I run Claude Code Club, where almost 8,000 of us are learning Claude Code and building and selling real things with it. That's where I share all of this first. So if you want the repo link plus access to the community, check my pinned comment for the link.
+
+15　@install.worthy　|　用 Claude Animated Shorts 讲一座桥倒塌的故事
+99,500 views　·　38 s　·　https://www.tiktok.com/@install.worthy/video/7704363342118259999
+
+You've seen cartoon history shorts like this, but no animator drew this one, and no AI video generator made it. It's code from a free Claude skill.
+
+This one's about 1831. Seventy-four soldiers march across an iron bridge, every boot hitting at once. Under the hood, it's a plain 3D town. So the recipe inks every outline, blurs the background like a real lens, and even synthesizes the march music.
+
+Then the bridge starts bouncing. The soldiers stomp harder for fun, and one bolt snaps. The whole end drops into the river.
+
+My Mac rendered all 67 seconds in 44. So copy the folder into your Claude skills, tell Claude your story, and it follows the same recipe. Save this for your first cartoon.

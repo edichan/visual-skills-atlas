@@ -1,0 +1,179 @@
+﻿1
+00:00:00,000 --> 00:00:03,560
+here's how to use cloth to create gorgeous on brand presentation decks
+
+2
+00:00:03,561 --> 00:00:06,541
+this is probably the most common thing people ask me in my workshops
+
+3
+00:00:06,560 --> 00:00:08,360
+yes you can use things like gamma
+
+4
+00:00:08,361 --> 00:00:08,881
+but honestly
+
+5
+00:00:08,882 --> 00:00:12,561
+you just need to train cloth and it will do a fantastic job for you
+
+6
+00:00:12,562 --> 00:00:14,641
+this will work on a free or paid account
+
+7
+00:00:14,642 --> 00:00:16,741
+okay so your skills
+
+8
+00:00:16,760 --> 00:00:18,800
+if you go to customize and left hand menu
+
+9
+00:00:18,801 --> 00:00:20,401
+you'll see that's where they live
+
+10
+00:00:20,402 --> 00:00:21,201
+okay now
+
+11
+00:00:21,202 --> 00:00:24,401
+Claude already has a skill for producing Powerpoint decks
+
+12
+00:00:24,402 --> 00:00:25,761
+but we're gonna create a new one
+
+13
+00:00:25,762 --> 00:00:28,221
+so open your best Powerpoint presentation
+
+14
+00:00:28,280 --> 00:00:30,480
+and screenshot a few of the best slides
+
+15
+00:00:30,481 --> 00:00:32,521
+or the different layouts that you wanna capture
+
+16
+00:00:32,522 --> 00:00:34,121
+maybe title slide section
+
+17
+00:00:34,122 --> 00:00:35,761
+title bulletpoint slide
+
+18
+00:00:35,762 --> 00:00:36,921
+things like that right
+
+19
+00:00:36,922 --> 00:00:38,681
+start a new chat in Claude
+
+20
+00:00:38,682 --> 00:00:40,641
+drop those screenshots in and say
+
+21
+00:00:40,642 --> 00:00:44,221
+I wanna create a skill to produce on brand Powerpoint presentations
+
+22
+00:00:44,280 --> 00:00:47,000
+use these screenshots to define the rules
+
+23
+00:00:47,001 --> 00:00:49,661
+what I would also do is drop in your font files
+
+24
+00:00:49,680 --> 00:00:51,440
+and also if you know your brand colours
+
+25
+00:00:51,441 --> 00:00:53,221
+then paste them in as well
+
+26
+00:00:53,280 --> 00:00:54,960
+when it's done creating that skill
+
+27
+00:00:54,961 --> 00:00:58,021
+it might actually run a test and show you a few slides
+
+28
+00:00:58,080 --> 00:00:59,560
+or if it doesn't just say
+
+29
+00:00:59,561 --> 00:01:01,921
+test this skill with a 5 slide deck
+
+30
+00:01:01,922 --> 00:01:03,361
+or social media performance
+
+31
+00:01:03,362 --> 00:01:05,201
+just make the numbers up for now okay
+
+32
+00:01:05,202 --> 00:01:07,201
+and that will give you a sense of how it will respond
+
+33
+00:01:07,202 --> 00:01:08,901
+when it's doing real work for you
+
+34
+00:01:08,960 --> 00:01:10,520
+now there's probably gonna be things you don't like
+
+35
+00:01:10,521 --> 00:01:11,521
+things that need tweaking
+
+36
+00:01:11,522 --> 00:01:14,121
+that's normal so now you just say thanks
+
+37
+00:01:14,122 --> 00:01:17,321
+a few amends and just list all the things you wanna change
+
+38
+00:01:17,322 --> 00:01:19,601
+try and capture them all in one chat to save time
+
+39
+00:01:19,602 --> 00:01:21,401
+but just keep tweaking it till it's perfect
+
+40
+00:01:21,402 --> 00:01:22,361
+and then when you're happy
+
+41
+00:01:22,362 --> 00:01:25,881
+hit save skill and that gets saved into those skills
+
+42
+00:01:25,882 --> 00:01:27,681
+that we saw in the customized section
+
+43
+00:01:27,682 --> 00:01:31,041
+and that's it and now anytime you can give it spreadsheets
+
+44
+00:01:31,042 --> 00:01:34,041
+raw data vague ideas for it to go and research
+
+45
+00:01:34,042 --> 00:01:36,643
+and it will be able to create beautifully branded decks for you

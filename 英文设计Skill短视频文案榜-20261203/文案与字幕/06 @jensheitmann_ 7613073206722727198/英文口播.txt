@@ -1,0 +1,7 @@
+﻿You probably haven't unlocked the full design power of your Claude Code. And I'm not just talking about the frontend skill. Here are three systems you need to install into your Claude Code right now to really take your web and app design to the next level.
+
+First, you need to install Google's Stitch MCP and Nano Banana 2 to make really powerful mockups for Claude Code to use as reference.
+
+Next, you need to get this pro UX/UI design skill from this GitHub library here. And to tie it all together, you need to use an asset library like 21st.dev that holds a ton of beautiful 3D and reactive components for you to use in your apps or websites.
+
+Now, using all three together will take your designs looking from something like this into looking something like this, this, or this. When it comes to designing with AI, we as the humans are the ones that set the standard of the quality. Using these three systems will raise the floor of all of your future projects.

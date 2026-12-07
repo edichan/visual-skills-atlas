@@ -1,0 +1,83 @@
+﻿1
+00:00:00,220 --> 00:00:02,980
+You probably haven't unlocked the full design power of your Claude
+
+2
+00:00:02,981 --> 00:00:05,741
+code. And I'm not just talking about the front end skill.
+
+3
+00:00:05,742 --> 00:00:08,701
+Here are three systems you need to install into your Claude code
+
+4
+00:00:08,702 --> 00:00:12,581
+right now to really take your web and app design to the next level.
+
+5
+00:00:12,582 --> 00:00:15,741
+First, you need to install Google's Stitch MCP
+
+6
+00:00:15,742 --> 00:00:17,321
+and Nano Banana 2
+
+7
+00:00:17,360 --> 00:00:21,420
+to make really powerful mockups for Claude Code to use as reference.
+
+8
+00:00:21,421 --> 00:00:21,741
+Next,
+
+9
+00:00:21,742 --> 00:00:27,901
+you need to get this pro UX UI design skill from this Github library
+
+10
+00:00:27,902 --> 00:00:29,501
+here. And to tie it all together,
+
+11
+00:00:29,502 --> 00:00:32,341
+you need to use an asset library like 21st dot dev
+
+12
+00:00:32,342 --> 00:00:35,061
+that holds a ton of beautiful
+
+13
+00:00:35,062 --> 00:00:39,221
+3D and reactive components for you to use in your apps or websites.
+
+14
+00:00:39,222 --> 00:00:40,621
+Now using all three together
+
+15
+00:00:40,622 --> 00:00:42,781
+will take your designs looking from something like this
+
+16
+00:00:42,782 --> 00:00:44,941
+into looking something like this,
+
+17
+00:00:44,942 --> 00:00:47,321
+this, or this.
+
+18
+00:00:47,540 --> 00:00:49,340
+When it comes to designing with AI,
+
+19
+00:00:49,341 --> 00:00:53,141
+we as the humans are the ones that set the standard of the quality.
+
+20
+00:00:53,142 --> 00:00:54,381
+Using these three systems
+
+21
+00:00:54,382 --> 00:00:57,760
+will raise the floor of all of your future project.

@@ -1,0 +1,65 @@
+WEBVTT
+
+
+00:00:00.000 --> 00:00:01.660
+If you use Claude code for web design,
+
+00:00:01.661 --> 00:00:04.101
+then here are three skills you gotta try out.
+
+00:00:04.102 --> 00:00:05.261
+Now, the first one's pretty obvious.
+
+00:00:05.262 --> 00:00:07.621
+That's the front end design skill from anthropic,
+
+00:00:07.622 --> 00:00:10.021
+and it's the easiest way to go from AI
+
+00:00:10.022 --> 00:00:12.661
+slope front ends to something that actually looks pretty decent.
+
+00:00:12.662 --> 00:00:13.981
+Number two is the U I U X.
+
+00:00:13.982 --> 00:00:16.701
+Pro Max skill. This is like the front end skill,
+
+00:00:16.702 --> 00:00:20.061
+but on steroids. This one includes an entire reasoning engine
+
+00:00:20.062 --> 00:00:21.341
+that has specialized rules
+
+00:00:21.342 --> 00:00:23.181
+depending on whatever niche you're trying to build for.
+
+00:00:23.182 --> 00:00:25.101
+Now, the third tool is Playwrite CLI.
+
+00:00:25.102 --> 00:00:26.621
+Now, this isn't a web design tool,
+
+00:00:26.622 --> 00:00:30.341
+but it is perfect for actually testing the websites you build.
+
+00:00:30.342 --> 00:00:32.561
+Let's say you adjust a form submission.
+
+00:00:32.640 --> 00:00:34.260
+Well, if I use the Playwright CLI tool,
+
+00:00:34.261 --> 00:00:38.181
+I can then have Claude Code spin up three instances of Chrome
+
+00:00:38.182 --> 00:00:39.861
+and use a browser automation
+
+00:00:39.862 --> 00:00:42.301
+that tests the form from a bunch of different angles
+
+00:00:42.302 --> 00:00:44.021
+to make sure it's actually working.
+
+00:00:44.022 --> 00:00:45.983
+So this is a huge time saver.

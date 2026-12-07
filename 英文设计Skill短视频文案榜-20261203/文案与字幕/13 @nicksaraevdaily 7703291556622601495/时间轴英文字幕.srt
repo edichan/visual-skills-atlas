@@ -1,0 +1,51 @@
+﻿1
+00:00:00,000 --> 00:00:02,980
+Somebody just packed over 700 of their best website designs
+
+2
+00:00:02,981 --> 00:00:03,901
+into a free skill
+
+3
+00:00:03,902 --> 00:00:07,141
+so your AI can learn from that and stop building shitty sites.
+
+4
+00:00:07,142 --> 00:00:09,541
+It's called Motion Sites and it's fully open source.
+
+5
+00:00:09,542 --> 00:00:11,861
+You just install it in Claude Code Codex Cursor,
+
+6
+00:00:11,862 --> 00:00:13,101
+or really any agent
+
+7
+00:00:13,102 --> 00:00:15,021
+and ask for a website and they'll build a cinematic
+
+8
+00:00:15,022 --> 00:00:17,301
+animated one instead of generic AI slop.
+
+9
+00:00:17,302 --> 00:00:19,261
+From fashion brands to gaming screens
+
+10
+00:00:19,262 --> 00:00:21,181
+and even luxury real estate pages,
+
+11
+00:00:21,182 --> 00:00:22,421
+this will do it all for you.
+
+12
+00:00:22,422 --> 00:00:23,581
+Wanna try it for yourselves?
+
+13
+00:00:23,582 --> 00:00:25,038
+Just check the PIN comment below.

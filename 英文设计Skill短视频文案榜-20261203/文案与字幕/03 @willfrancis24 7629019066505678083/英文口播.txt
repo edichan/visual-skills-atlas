@@ -1,0 +1,13 @@
+﻿Here’s how to use Claude to create gorgeous, on-brand presentation decks. This is probably the most common thing people ask me in my workshops. Yes, you can use things like Gamma, but honestly, you just need to train Claude and it will do a fantastic job for you. This will work on a free or paid account.
+
+Okay, so your skills. If you go to Customize in the left-hand menu, you’ll see that’s where they live. Okay, now Claude already has a skill for producing PowerPoint decks, but we’re gonna create a new one.
+
+So open your best PowerPoint presentation and screenshot a few of the best slides, or the different layouts that you wanna capture. Maybe title slide, section title, bullet points slide, things like that, right?
+
+Start a new chat in Claude, drop those screenshots in, and say, “I wanna create a skill to produce on-brand PowerPoint presentations. Use these screenshots to define the rules.” What I would also do is drop in your font files, and also, if you know your brand colours, then paste them in as well.
+
+When it’s done creating that skill, it might actually run a test and show you a few slides. Or if it doesn’t, just say, “Test this skill with a five-slide deck. Our social media performance. Just make the numbers up for now.” Okay? And that will give you a sense of how it will respond when it’s doing real work for you.
+
+Now there’s probably gonna be things you don’t like, things that need tweaking. That’s normal. So now you just say, “Thanks, a few amends,” and just list all the things you wanna change. Try and capture them all in one chat to save time, but just keep tweaking it till it’s perfect.
+
+And then when you’re happy, hit Save Skill and that gets saved into those skills that we saw in the Customize section. And that’s it. And now, anytime, you can give it spreadsheets, raw data, vague ideas for it to go and research, and it will be able to create beautifully branded decks for you.

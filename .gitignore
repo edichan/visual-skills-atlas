@@ -1,0 +1,17 @@
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Local editor and operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+
+# Dependency and interpreter caches
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/

@@ -1,0 +1,79 @@
+﻿1
+00:00:00,000 --> 00:00:03,280
+3 Cloudcode skills every designer should install right now
+
+2
+00:00:03,281 --> 00:00:04,881
+the last one is my favorite
+
+3
+00:00:04,882 --> 00:00:06,801
+first Emil Kowalski design skill
+
+4
+00:00:06,802 --> 00:00:08,001
+usually when you vibe code
+
+5
+00:00:08,002 --> 00:00:10,801
+everything comes out static with no animations
+
+6
+00:00:10,802 --> 00:00:13,361
+this skill teaches cloud how to add the right easing
+
+7
+00:00:13,362 --> 00:00:15,141
+and motion to your interfaces
+
+8
+00:00:15,280 --> 00:00:18,560
+install it with one command and your UI instantly feels alive
+
+9
+00:00:18,561 --> 00:00:21,081
+next install whatever front end skill you're using
+
+10
+00:00:21,082 --> 00:00:23,121
+and replace it with impeccable design
+
+11
+00:00:23,122 --> 00:00:25,961
+it gives Claude 20 design commands for typography
+
+12
+00:00:25,962 --> 00:00:27,241
+color contrast layout
+
+13
+00:00:27,242 --> 00:00:28,921
+and spacing just run slash
+
+14
+00:00:28,922 --> 00:00:31,841
+polish and Claude cleans up your entire interface
+
+15
+00:00:31,842 --> 00:00:34,201
+finally my personal favorite skiller
+
+16
+00:00:34,202 --> 00:00:36,961
+this one pulls real design references and examples
+
+17
+00:00:36,962 --> 00:00:39,801
+so clothes stops generating generic looking sites
+
+18
+00:00:39,802 --> 00:00:42,441
+and the results are pretty impressive as you can see
+
+19
+00:00:42,442 --> 00:00:45,081
+comment skill and I'll send you a complete install guide
+
+20
+00:00:45,082 --> 00:00:47,417
+plus a free course on cloud code for beginners

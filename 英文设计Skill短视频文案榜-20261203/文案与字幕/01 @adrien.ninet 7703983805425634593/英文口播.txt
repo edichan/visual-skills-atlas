@@ -1,0 +1,9 @@
+﻿Three Figma skills every designer should install right now. The last one is my favorite.
+
+First, /find-animation-opportunities. Usually, when you design in Figma, your screens look great, but everything stays static. This skill scans your designs and suggests motion with the exact easing and timing. I keep what fits my style and the UI instantly feels alive.
+
+Next, /ui-state-expander. Attach your design library, run the skill, and it builds the loading, empty, error, and success states of your screen with your own components. Now your developer gets every screen, not just the pretty ones.
+
+Finally, my personal favorite, /comments-do-try-consider. You know that file with 40 client comments that all contradict each other? This skill reads every single one and turns them into a clear “do, try, and consider” plan right on the canvas.
+
+Figma Agent is now available on all Figma plans, so try it yourself!

@@ -1,0 +1,51 @@
+﻿1
+00:00:00,000 --> 00:00:02,100
+Build stunning websites using Claude code.
+
+2
+00:00:02,101 --> 00:00:03,301
+Here's how to set it up. First,
+
+3
+00:00:03,302 --> 00:00:06,741
+search for the UI UX Pro Max skill on Github.
+
+4
+00:00:06,742 --> 00:00:10,261
+Copy the URL and then paste it into Claude code and say
+
+5
+00:00:10,262 --> 00:00:14,061
+install this skill. This gives Claude a database of over 50 UI styles,
+
+6
+00:00:14,062 --> 00:00:17,121
+97 color palettes, and 57 font pairings.
+
+7
+00:00:17,122 --> 00:00:21,101
+Next, go to twentyfirstdev and grab their magic MCP server command.
+
+8
+00:00:21,102 --> 00:00:24,561
+Paste it into Claude code and say install this MCP server.
+
+9
+00:00:24,562 --> 00:00:26,581
+Now when you ask Claude to build a website,
+
+10
+00:00:26,582 --> 00:00:28,841
+the output includes proper animations,
+
+11
+00:00:28,980 --> 00:00:32,780
+glassmorphism gradients, and layouts that actually look professional.
+
+12
+00:00:32,781 --> 00:00:35,201
+So if you'd like to check this out for yourself,
+
+13
+00:00:35,260 --> 00:00:38,180
+just comment design and the links will be sent your way.

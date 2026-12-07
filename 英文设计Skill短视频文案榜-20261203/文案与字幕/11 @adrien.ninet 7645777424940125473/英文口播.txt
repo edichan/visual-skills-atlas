@@ -1,0 +1,9 @@
+﻿You can now build dashboards that don't look like AI-generated in literally under ten minutes. Here's the three-step process.
+
+Step one. Go to this site and pick the dashboard block you like. Copy the prompt and paste it into Claude Code. Then describe what the dashboard is for so Claude adapts the template instead of just replicating it.
+
+Step two. Open Limora and go to Background Image. Describe the visual you want and adjust the settings. Then download the image, upload it to Claude Code, and ask it to add it in your dashboard as a banner. This is what makes your dashboard stop looking like every other AI build.
+
+Step three. Install this skill in Claude Code and ask it to animate your interface. Refine your design, and once everything looks good, ask Claude to publish it, and your dashboard is live.
+
+My full workflow guide is linked in my bio. Go grab it.
